@@ -1,0 +1,461 @@
+requisition_id,job_title,job_family,seniority,department,location,recruiter_id,hiring_manager_id,opened_date,openings,budgeted_base_salary_eur,status,filled_date
+REQ-0001,Mid Engineering Engineer,Engineering,Mid,Engineering,Amsterdam,REC-03,HM-004,2024-09-11,1,76500,Open,
+REQ-0002,Junior Engineering Engineer,Engineering,Junior,Engineering,Amsterdam,REC-03,HM-021,2025-02-09,1,53500,Filled,2025-04-01
+REQ-0003,Senior Sales Specialist,Sales,Senior,Sales,Dublin,REC-04,HM-017,2025-04-05,3,77000,Partially Filled,2025-05-22
+REQ-0004,Junior Finance Specialist,Finance,Junior,Finance,Amsterdam,REC-03,HM-038,2024-07-15,1,40500,Filled,2024-08-31
+REQ-0005,Senior Sales Specialist,Sales,Senior,Sales,Remote (EU),REC-05,HM-021,2026-07-22,1,83500,Open,
+REQ-0006,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Dublin,REC-01,HM-016,2026-09-29,1,43500,Open,
+REQ-0007,Senior Engineering Engineer,Engineering,Senior,Engineering,Berlin,REC-02,HM-011,2025-03-09,1,116500,Cancelled,
+REQ-0008,Mid Data Specialist,Data & Analytics,Mid,Data & Analytics,Dublin,REC-01,HM-019,2025-10-23,1,71500,Cancelled,
+REQ-0009,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Remote (EU),REC-05,HM-030,2025-07-10,1,50500,Filled,2025-08-08
+REQ-0010,Junior Engineering Engineer,Engineering,Junior,Engineering,Dublin,REC-01,HM-022,2025-06-15,1,56500,Filled,2025-10-13
+REQ-0011,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Amsterdam,REC-03,HM-008,2026-10-22,3,64000,Open,
+REQ-0012,Senior Data Specialist,Data & Analytics,Senior,Data & Analytics,Remote (EU),REC-05,HM-008,2025-11-08,1,99500,Filled,2026-01-08
+REQ-0013,Senior Finance Specialist,Finance,Senior,Finance,Remote (EU),REC-05,HM-039,2026-09-17,1,86000,Open,
+REQ-0014,Lead Data Specialist,Data & Analytics,Lead,Data & Analytics,Remote (EU),REC-05,HM-044,2024-07-31,1,129500,Filled,2024-11-15
+REQ-0015,Junior Engineering Engineer,Engineering,Junior,Engineering,Amsterdam,REC-03,HM-041,2025-01-22,1,61000,Filled,2025-03-19
+REQ-0016,Senior People Specialist,People,Senior,People,Amsterdam,REC-03,HM-038,2025-01-29,1,83000,Open,
+REQ-0017,Mid Operations Specialist,Operations,Mid,Operations,Dublin,REC-04,HM-015,2025-08-13,1,45000,Filled,2025-09-13
+REQ-0018,Mid Marketing Specialist,Marketing,Mid,Marketing,Amsterdam,REC-03,HM-045,2024-11-18,1,49000,Filled,2024-12-16
+REQ-0019,Junior Finance Specialist,Finance,Junior,Finance,Dublin,REC-01,HM-037,2025-03-06,1,44500,Cancelled,
+REQ-0020,Mid People Specialist,People,Mid,People,Dublin,REC-04,HM-006,2026-02-22,1,50500,Filled,2026-03-28
+REQ-0021,Lead Finance Specialist,Finance,Lead,Finance,Dublin,REC-01,HM-008,2025-06-03,1,94000,Cancelled,
+REQ-0022,Junior Finance Specialist,Finance,Junior,Finance,Amsterdam,REC-03,HM-017,2025-02-10,1,40000,Filled,2025-03-25
+REQ-0023,Mid Data Specialist,Data & Analytics,Mid,Data & Analytics,Dublin,REC-04,HM-036,2025-04-20,1,67000,Filled,2025-06-09
+REQ-0024,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Dublin,REC-04,HM-035,2026-02-24,1,51500,Cancelled,
+REQ-0025,Mid Marketing Specialist,Marketing,Mid,Marketing,Dublin,REC-04,HM-035,2024-09-26,1,48500,Filled,2024-11-05
+REQ-0026,Junior Engineering Engineer,Engineering,Junior,Engineering,Remote (EU),REC-05,HM-005,2025-02-13,1,51500,Cancelled,
+REQ-0027,Mid Sales Specialist,Sales,Mid,Sales,Remote (EU),REC-05,HM-042,2025-07-27,1,57000,Open,
+REQ-0028,Junior Finance Specialist,Finance,Junior,Finance,Dublin,REC-04,HM-027,2025-02-02,1,44500,Filled,2025-03-08
+REQ-0029,Junior Engineering Engineer,Engineering,Junior,Engineering,Amsterdam,REC-03,HM-042,2026-03-22,1,55000,Cancelled,
+REQ-0030,Mid Sales Specialist,Sales,Mid,Sales,Dublin,REC-01,HM-030,2025-09-21,2,57500,Open,
+REQ-0031,Junior Engineering Engineer,Engineering,Junior,Engineering,Dublin,REC-01,HM-013,2026-06-18,1,50000,Filled,2026-08-12
+REQ-0032,Senior Finance Specialist,Finance,Senior,Finance,Berlin,REC-02,HM-004,2025-07-24,1,80500,Cancelled,
+REQ-0033,Senior Finance Specialist,Finance,Senior,Finance,Remote (EU),REC-05,HM-022,2024-09-24,1,92500,Open,
+REQ-0034,Lead Marketing Specialist,Marketing,Lead,Marketing,Berlin,REC-02,HM-028,2026-04-03,1,95000,Cancelled,
+REQ-0035,Junior People Specialist,People,Junior,People,Amsterdam,REC-03,HM-042,2025-01-28,1,40500,Filled,2025-03-01
+REQ-0036,Senior Engineering Engineer,Engineering,Senior,Engineering,Remote (EU),REC-05,HM-021,2026-07-30,1,117000,Filled,2026-10-03
+REQ-0037,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Berlin,REC-02,HM-004,2025-04-26,2,29500,Partially Filled,2025-05-24
+REQ-0038,Mid Sales Specialist,Sales,Mid,Sales,Berlin,REC-02,HM-012,2025-04-23,1,59500,Cancelled,
+REQ-0039,Junior Engineering Engineer,Engineering,Junior,Engineering,Dublin,REC-01,HM-019,2025-05-12,1,52500,Filled,2025-07-04
+REQ-0040,Junior Engineering Engineer,Engineering,Junior,Engineering,Berlin,REC-02,HM-032,2025-08-10,1,53500,Filled,2025-09-26
+REQ-0041,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-01,HM-005,2026-10-04,1,86500,Open,
+REQ-0042,Junior Operations Specialist,Operations,Junior,Operations,Remote (EU),REC-05,HM-042,2025-11-20,2,29000,Cancelled,
+REQ-0043,Mid Sales Specialist,Sales,Mid,Sales,Dublin,REC-01,HM-011,2024-11-19,2,66000,Partially Filled,2025-01-25
+REQ-0044,Mid People Specialist,People,Mid,People,Berlin,REC-02,HM-007,2026-02-05,1,53000,Filled,2026-06-06
+REQ-0045,Mid Engineering Engineer,Engineering,Mid,Engineering,Remote (EU),REC-05,HM-033,2026-03-08,1,85500,Filled,2026-04-07
+REQ-0046,Mid People Specialist,People,Mid,People,Remote (EU),REC-05,HM-011,2026-07-16,1,50500,Open,
+REQ-0047,Senior Engineering Engineer,Engineering,Senior,Engineering,Berlin,REC-02,HM-025,2025-07-30,1,111000,Filled,2025-09-27
+REQ-0048,Senior Finance Specialist,Finance,Senior,Finance,Dublin,REC-04,HM-026,2026-02-01,1,79500,Filled,2026-03-02
+REQ-0049,Junior Finance Specialist,Finance,Junior,Finance,Remote (EU),REC-05,HM-017,2025-02-03,1,41500,Filled,2025-03-30
+REQ-0050,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Dublin,REC-01,HM-008,2026-10-06,2,42500,Open,
+REQ-0051,Senior Engineering Engineer,Engineering,Senior,Engineering,Remote (EU),REC-05,HM-026,2025-06-11,1,128000,Filled,2025-08-03
+REQ-0052,Junior Finance Specialist,Finance,Junior,Finance,Remote (EU),REC-05,HM-027,2024-10-23,1,43000,Filled,2024-11-17
+REQ-0053,Mid Marketing Specialist,Marketing,Mid,Marketing,Dublin,REC-01,HM-018,2025-09-10,1,60500,Filled,2025-10-21
+REQ-0054,Mid Sales Specialist,Sales,Mid,Sales,Dublin,REC-04,HM-013,2025-02-22,1,62000,Cancelled,
+REQ-0055,Junior Finance Specialist,Finance,Junior,Finance,Dublin,REC-04,HM-015,2025-04-03,1,40500,Filled,2025-05-12
+REQ-0056,Senior Engineering Engineer,Engineering,Senior,Engineering,Berlin,REC-02,HM-035,2026-04-09,1,117000,Filled,2026-05-27
+REQ-0057,Lead Marketing Specialist,Marketing,Lead,Marketing,Berlin,REC-02,HM-025,2025-11-13,1,95500,Open,
+REQ-0058,Senior Data Specialist,Data & Analytics,Senior,Data & Analytics,Dublin,REC-01,HM-001,2026-02-01,1,102000,Filled,2026-03-06
+REQ-0059,Mid Sales Specialist,Sales,Mid,Sales,Berlin,REC-02,HM-045,2025-06-11,1,57500,Cancelled,
+REQ-0060,Mid Operations Specialist,Operations,Mid,Operations,Berlin,REC-02,HM-039,2026-01-01,3,48000,Open,
+REQ-0061,Lead Data Specialist,Data & Analytics,Lead,Data & Analytics,Dublin,REC-01,HM-043,2025-05-28,1,119000,Filled,2025-06-20
+REQ-0062,Mid Finance Specialist,Finance,Mid,Finance,Berlin,REC-02,HM-029,2024-08-09,1,63500,Cancelled,
+REQ-0063,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-01,HM-045,2025-02-14,1,78500,Cancelled,
+REQ-0064,Lead Finance Specialist,Finance,Lead,Finance,Berlin,REC-02,HM-026,2024-11-06,1,106000,Open,
+REQ-0065,Mid Engineering Engineer,Engineering,Mid,Engineering,Berlin,REC-02,HM-044,2024-07-09,1,80000,Filled,2024-09-07
+REQ-0066,Senior Finance Specialist,Finance,Senior,Finance,Berlin,REC-02,HM-031,2026-02-22,1,90500,Filled,2026-03-31
+REQ-0067,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Dublin,REC-04,HM-001,2025-10-01,1,60000,Open,
+REQ-0068,Mid Finance Specialist,Finance,Mid,Finance,Remote (EU),REC-05,HM-027,2025-12-29,1,60000,Cancelled,
+REQ-0069,Senior Data Specialist,Data & Analytics,Senior,Data & Analytics,Berlin,REC-02,HM-004,2026-09-08,1,98000,Filled,2026-10-29
+REQ-0070,Senior Operations Specialist,Operations,Senior,Operations,Dublin,REC-01,HM-002,2026-09-08,1,59500,Open,
+REQ-0071,Senior Marketing Specialist,Marketing,Senior,Marketing,Berlin,REC-02,HM-009,2026-09-05,1,69500,Open,
+REQ-0072,Mid Finance Specialist,Finance,Mid,Finance,Amsterdam,REC-03,HM-034,2025-12-09,1,62000,Filled,2026-01-22
+REQ-0073,Senior People Specialist,People,Senior,People,Berlin,REC-02,HM-021,2024-08-27,1,77500,Filled,2024-10-04
+REQ-0074,Junior Data Specialist,Data & Analytics,Junior,Data & Analytics,Remote (EU),REC-05,HM-017,2026-05-25,1,46000,Filled,2026-08-18
+REQ-0075,Senior Engineering Engineer,Engineering,Senior,Engineering,Dublin,REC-01,HM-004,2024-11-12,1,96000,Filled,2024-12-22
+REQ-0076,Junior Engineering Engineer,Engineering,Junior,Engineering,Amsterdam,REC-03,HM-024,2025-01-19,1,50500,Filled,2025-02-14
+REQ-0077,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Dublin,REC-01,HM-036,2025-10-01,1,82000,Filled,2025-11-02
+REQ-0078,Mid Sales Specialist,Sales,Mid,Sales,Remote (EU),REC-05,HM-007,2026-06-30,1,53000,Open,
+REQ-0079,Mid Data Specialist,Data & Analytics,Mid,Data & Analytics,Remote (EU),REC-05,HM-037,2025-09-07,1,70500,Filled,2025-11-26
+REQ-0080,Senior Data Specialist,Data & Analytics,Senior,Data & Analytics,Dublin,REC-04,HM-038,2026-01-02,1,94500,Open,
+REQ-0081,Junior Operations Specialist,Operations,Junior,Operations,Dublin,REC-01,HM-027,2026-06-14,1,33000,Filled,2026-09-16
+REQ-0082,Senior Data Specialist,Data & Analytics,Senior,Data & Analytics,Dublin,REC-04,HM-023,2025-02-22,1,98500,Cancelled,
+REQ-0083,Junior Marketing Specialist,Marketing,Junior,Marketing,Berlin,REC-02,HM-028,2025-01-15,1,41000,Filled,2025-02-16
+REQ-0084,Mid Marketing Specialist,Marketing,Mid,Marketing,Remote (EU),REC-05,HM-022,2025-01-25,1,62000,Filled,2025-03-07
+REQ-0085,Junior Marketing Specialist,Marketing,Junior,Marketing,Dublin,REC-04,HM-009,2024-08-29,1,39500,Filled,2024-10-28
+REQ-0086,Mid Engineering Engineer,Engineering,Mid,Engineering,Berlin,REC-02,HM-015,2026-01-21,1,84500,Filled,2026-03-22
+REQ-0087,Mid Marketing Specialist,Marketing,Mid,Marketing,Dublin,REC-01,HM-039,2024-09-13,1,60500,Cancelled,
+REQ-0088,Junior People Specialist,People,Junior,People,Remote (EU),REC-05,HM-024,2025-07-07,1,39000,Filled,2025-08-18
+REQ-0089,Mid Operations Specialist,Operations,Mid,Operations,Berlin,REC-02,HM-031,2025-03-29,1,42000,Filled,2025-06-14
+REQ-0090,Mid Sales Specialist,Sales,Mid,Sales,Berlin,REC-02,HM-019,2026-07-11,2,57000,Partially Filled,2026-09-20
+REQ-0091,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Remote (EU),REC-05,HM-002,2026-04-03,1,51000,Filled,2026-05-02
+REQ-0092,Mid Engineering Engineer,Engineering,Mid,Engineering,Berlin,REC-02,HM-037,2024-07-19,1,75500,Cancelled,
+REQ-0093,Senior Engineering Engineer,Engineering,Senior,Engineering,Berlin,REC-02,HM-045,2025-01-25,1,96500,Filled,2025-02-20
+REQ-0094,Junior Operations Specialist,Operations,Junior,Operations,Dublin,REC-01,HM-036,2024-07-13,1,29500,Filled,2024-09-14
+REQ-0095,Senior Sales Specialist,Sales,Senior,Sales,Berlin,REC-02,HM-030,2026-03-13,1,93000,Open,
+REQ-0096,Mid Engineering Engineer,Engineering,Mid,Engineering,Amsterdam,REC-03,HM-013,2026-10-22,1,75500,Open,
+REQ-0097,Junior Engineering Engineer,Engineering,Junior,Engineering,Berlin,REC-02,HM-045,2025-02-01,1,59500,Filled,2025-03-17
+REQ-0098,Senior Engineering Engineer,Engineering,Senior,Engineering,Remote (EU),REC-05,HM-035,2026-01-15,1,93500,Open,
+REQ-0099,Senior Engineering Engineer,Engineering,Senior,Engineering,Dublin,REC-01,HM-044,2025-01-31,1,105000,Filled,2025-02-22
+REQ-0100,Mid Data Specialist,Data & Analytics,Mid,Data & Analytics,Dublin,REC-04,HM-003,2026-08-02,1,70500,Filled,2026-09-19
+REQ-0101,Mid Marketing Specialist,Marketing,Mid,Marketing,Dublin,REC-04,HM-024,2026-08-23,1,58000,Open,
+REQ-0102,Mid People Specialist,People,Mid,People,Amsterdam,REC-03,HM-016,2025-02-21,1,53500,Filled,2025-03-16
+REQ-0103,Mid Sales Specialist,Sales,Mid,Sales,Dublin,REC-01,HM-030,2024-08-04,3,62000,Partially Filled,2024-10-27
+REQ-0104,Senior Data Specialist,Data & Analytics,Senior,Data & Analytics,Dublin,REC-04,HM-035,2024-07-01,1,104500,Open,
+REQ-0105,Junior Sales Specialist,Sales,Junior,Sales,Berlin,REC-02,HM-028,2026-09-28,3,42000,Open,
+REQ-0106,Senior Engineering Engineer,Engineering,Senior,Engineering,Dublin,REC-04,HM-009,2024-10-18,1,110500,Filled,2024-11-17
+REQ-0107,Junior Marketing Specialist,Marketing,Junior,Marketing,Remote (EU),REC-05,HM-043,2025-10-06,1,38500,Cancelled,
+REQ-0108,Mid Data Specialist,Data & Analytics,Mid,Data & Analytics,Remote (EU),REC-05,HM-014,2026-06-11,1,80500,Filled,2026-07-04
+REQ-0109,Mid Data Specialist,Data & Analytics,Mid,Data & Analytics,Berlin,REC-02,HM-034,2024-10-31,1,67500,Open,
+REQ-0110,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Berlin,REC-02,HM-026,2025-01-26,1,35500,Open,
+REQ-0111,Senior Sales Specialist,Sales,Senior,Sales,Dublin,REC-01,HM-006,2024-08-12,1,87000,Cancelled,
+REQ-0112,Mid Marketing Specialist,Marketing,Mid,Marketing,Remote (EU),REC-05,HM-024,2024-12-18,1,50000,Filled,2025-02-03
+REQ-0113,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Dublin,REC-04,HM-011,2024-11-09,1,33000,Filled,2024-12-12
+REQ-0114,Lead Customer Success Specialist,Customer Success,Lead,Customer Success,Amsterdam,REC-03,HM-016,2025-07-22,1,86000,Cancelled,
+REQ-0115,Mid Engineering Engineer,Engineering,Mid,Engineering,Remote (EU),REC-05,HM-034,2024-11-11,1,77500,Cancelled,
+REQ-0116,Mid Sales Specialist,Sales,Mid,Sales,Dublin,REC-01,HM-003,2026-02-26,1,64000,Cancelled,
+REQ-0117,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-01,HM-014,2025-09-27,1,78000,Filled,2025-11-01
+REQ-0118,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Amsterdam,REC-03,HM-028,2026-03-22,1,69500,Cancelled,
+REQ-0119,Lead Data Specialist,Data & Analytics,Lead,Data & Analytics,Dublin,REC-04,HM-031,2026-09-07,1,127500,Open,
+REQ-0120,Senior Sales Specialist,Sales,Senior,Sales,Berlin,REC-02,HM-019,2024-10-27,2,90000,Partially Filled,2024-12-01
+REQ-0121,Mid Engineering Engineer,Engineering,Mid,Engineering,Berlin,REC-02,HM-004,2026-03-01,1,87500,Filled,2026-04-19
+REQ-0122,Mid Sales Specialist,Sales,Mid,Sales,Amsterdam,REC-03,HM-004,2024-09-29,3,57000,Partially Filled,2024-11-30
+REQ-0123,Junior Engineering Engineer,Engineering,Junior,Engineering,Remote (EU),REC-05,HM-030,2025-03-07,1,57500,Open,
+REQ-0124,Senior Engineering Engineer,Engineering,Senior,Engineering,Remote (EU),REC-05,HM-027,2025-06-01,1,111500,Filled,2025-08-21
+REQ-0125,Senior Sales Specialist,Sales,Senior,Sales,Amsterdam,REC-03,HM-029,2026-10-06,1,99000,Open,
+REQ-0126,Senior Marketing Specialist,Marketing,Senior,Marketing,Amsterdam,REC-03,HM-041,2025-02-10,1,81000,Cancelled,
+REQ-0127,Mid Finance Specialist,Finance,Mid,Finance,Remote (EU),REC-05,HM-002,2025-04-08,1,54500,Open,
+REQ-0128,Lead Marketing Specialist,Marketing,Lead,Marketing,Dublin,REC-04,HM-042,2024-10-30,1,85000,Cancelled,
+REQ-0129,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Remote (EU),REC-05,HM-017,2025-03-05,2,49000,Cancelled,
+REQ-0130,Mid Operations Specialist,Operations,Mid,Operations,Remote (EU),REC-05,HM-003,2026-01-13,1,46000,Filled,2026-03-10
+REQ-0131,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Dublin,REC-04,HM-008,2026-10-19,1,30500,Open,
+REQ-0132,Junior Marketing Specialist,Marketing,Junior,Marketing,Berlin,REC-02,HM-028,2026-02-23,1,35500,Cancelled,
+REQ-0133,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Dublin,REC-04,HM-029,2026-01-03,1,67000,Cancelled,
+REQ-0134,Senior Operations Specialist,Operations,Senior,Operations,Amsterdam,REC-03,HM-004,2025-10-07,2,60500,Filled,2025-12-28
+REQ-0135,Junior Sales Specialist,Sales,Junior,Sales,Dublin,REC-01,HM-029,2025-12-08,1,45000,Filled,2026-01-31
+REQ-0136,Junior Sales Specialist,Sales,Junior,Sales,Remote (EU),REC-05,HM-004,2025-02-04,3,43000,Partially Filled,2025-03-10
+REQ-0137,Junior Sales Specialist,Sales,Junior,Sales,Berlin,REC-02,HM-018,2025-02-04,3,44500,Partially Filled,2025-04-02
+REQ-0138,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Dublin,REC-04,HM-033,2024-10-11,1,69000,Cancelled,
+REQ-0139,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-01,HM-037,2025-02-15,1,74500,Filled,2025-04-11
+REQ-0140,Lead Engineering Engineer,Engineering,Lead,Engineering,Remote (EU),REC-05,HM-034,2026-06-12,1,127000,Filled,2026-10-03
+REQ-0141,Senior Engineering Engineer,Engineering,Senior,Engineering,Amsterdam,REC-03,HM-019,2026-10-01,1,106500,Filled,2026-10-28
+REQ-0142,Senior Operations Specialist,Operations,Senior,Operations,Remote (EU),REC-05,HM-006,2026-02-05,1,64500,Filled,2026-03-24
+REQ-0143,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Berlin,REC-02,HM-040,2024-09-12,1,63500,Filled,2024-12-05
+REQ-0144,Mid Data Specialist,Data & Analytics,Mid,Data & Analytics,Dublin,REC-04,HM-018,2025-09-01,1,68000,Open,
+REQ-0145,Junior Engineering Engineer,Engineering,Junior,Engineering,Berlin,REC-02,HM-039,2025-11-11,1,53500,Filled,2026-02-17
+REQ-0146,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Berlin,REC-02,HM-031,2025-12-01,2,44000,Cancelled,
+REQ-0147,Mid Operations Specialist,Operations,Mid,Operations,Amsterdam,REC-03,HM-012,2025-04-26,3,47000,Open,
+REQ-0148,Junior Data Specialist,Data & Analytics,Junior,Data & Analytics,Remote (EU),REC-05,HM-043,2026-04-01,1,54500,Filled,2026-04-30
+REQ-0149,Junior Sales Specialist,Sales,Junior,Sales,Amsterdam,REC-03,HM-033,2025-04-02,3,40000,Open,
+REQ-0150,Senior Engineering Engineer,Engineering,Senior,Engineering,Dublin,REC-01,HM-022,2024-10-02,1,91000,Filled,2024-11-16
+REQ-0151,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-01,HM-041,2025-06-12,1,75000,Filled,2025-08-06
+REQ-0152,Mid Operations Specialist,Operations,Mid,Operations,Berlin,REC-02,HM-013,2025-10-25,1,41000,Open,
+REQ-0153,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Amsterdam,REC-03,HM-032,2026-10-28,1,33500,Open,
+REQ-0154,Senior Finance Specialist,Finance,Senior,Finance,Amsterdam,REC-03,HM-018,2025-04-07,1,80000,Open,
+REQ-0155,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Dublin,REC-01,HM-036,2024-08-12,3,28500,Partially Filled,2024-10-05
+REQ-0156,Lead Data Specialist,Data & Analytics,Lead,Data & Analytics,Amsterdam,REC-03,HM-034,2025-12-01,1,120000,Filled,2026-01-29
+REQ-0157,Mid Sales Specialist,Sales,Mid,Sales,Amsterdam,REC-03,HM-028,2026-07-13,3,56500,Partially Filled,2026-09-13
+REQ-0158,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Amsterdam,REC-03,HM-037,2025-04-10,1,36500,Cancelled,
+REQ-0159,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Berlin,REC-02,HM-011,2025-11-14,2,49000,Partially Filled,2026-01-17
+REQ-0160,Junior Marketing Specialist,Marketing,Junior,Marketing,Dublin,REC-04,HM-040,2025-10-26,1,41000,Filled,2025-11-20
+REQ-0161,Lead Engineering Engineer,Engineering,Lead,Engineering,Dublin,REC-01,HM-006,2026-09-08,1,144000,Filled,2026-10-04
+REQ-0162,Junior Operations Specialist,Operations,Junior,Operations,Berlin,REC-02,HM-018,2026-02-10,1,33500,Filled,2026-03-23
+REQ-0163,Mid People Specialist,People,Mid,People,Dublin,REC-01,HM-028,2026-05-14,1,55500,Filled,2026-07-21
+REQ-0164,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Amsterdam,REC-03,HM-019,2025-08-22,3,67000,Partially Filled,2025-09-16
+REQ-0165,Mid Finance Specialist,Finance,Mid,Finance,Dublin,REC-01,HM-036,2026-02-20,1,63500,Filled,2026-04-02
+REQ-0166,Senior Data Specialist,Data & Analytics,Senior,Data & Analytics,Remote (EU),REC-05,HM-006,2024-08-09,1,113500,Cancelled,
+REQ-0167,Junior Data Specialist,Data & Analytics,Junior,Data & Analytics,Dublin,REC-01,HM-007,2025-03-22,1,48000,Filled,2025-04-16
+REQ-0168,Mid Engineering Engineer,Engineering,Mid,Engineering,Berlin,REC-02,HM-001,2025-11-29,1,73500,Filled,2026-01-27
+REQ-0169,Junior Sales Specialist,Sales,Junior,Sales,Dublin,REC-01,HM-017,2024-12-31,1,45000,Cancelled,
+REQ-0170,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-01,HM-027,2024-11-26,1,89000,Cancelled,
+REQ-0171,Lead Data Specialist,Data & Analytics,Lead,Data & Analytics,Remote (EU),REC-05,HM-022,2026-02-07,1,123000,Cancelled,
+REQ-0172,Junior Marketing Specialist,Marketing,Junior,Marketing,Remote (EU),REC-05,HM-010,2024-11-14,1,37000,Filled,2024-12-26
+REQ-0173,Mid Engineering Engineer,Engineering,Mid,Engineering,Amsterdam,REC-03,HM-026,2026-07-09,1,80500,Filled,2026-08-20
+REQ-0174,Senior Operations Specialist,Operations,Senior,Operations,Dublin,REC-04,HM-042,2026-08-22,1,62000,Open,
+REQ-0175,Mid Engineering Engineer,Engineering,Mid,Engineering,Berlin,REC-02,HM-012,2026-09-13,1,80500,Filled,2026-10-18
+REQ-0176,Mid Engineering Engineer,Engineering,Mid,Engineering,Remote (EU),REC-05,HM-016,2025-11-18,1,82500,Cancelled,
+REQ-0177,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Remote (EU),REC-05,HM-006,2025-02-21,1,67000,Filled,2025-04-24
+REQ-0178,Mid Sales Specialist,Sales,Mid,Sales,Remote (EU),REC-05,HM-030,2026-06-11,1,65000,Filled,2026-07-04
+REQ-0179,Junior People Specialist,People,Junior,People,Berlin,REC-02,HM-035,2025-02-02,1,35000,Open,
+REQ-0180,Senior Engineering Engineer,Engineering,Senior,Engineering,Berlin,REC-02,HM-043,2025-02-03,1,90000,Cancelled,
+REQ-0181,Mid Sales Specialist,Sales,Mid,Sales,Dublin,REC-01,HM-017,2025-07-26,2,64500,Partially Filled,2025-09-02
+REQ-0182,Junior People Specialist,People,Junior,People,Dublin,REC-04,HM-030,2025-01-05,1,31500,Open,
+REQ-0183,Mid Engineering Engineer,Engineering,Mid,Engineering,Remote (EU),REC-05,HM-008,2026-10-02,1,79000,Open,
+REQ-0184,Mid Operations Specialist,Operations,Mid,Operations,Amsterdam,REC-03,HM-031,2025-04-19,2,45500,Filled,2025-06-01
+REQ-0185,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Dublin,REC-04,HM-031,2024-08-14,1,41500,Filled,2024-09-19
+REQ-0186,Junior Finance Specialist,Finance,Junior,Finance,Amsterdam,REC-03,HM-007,2024-11-08,1,43000,Open,
+REQ-0187,Mid Sales Specialist,Sales,Mid,Sales,Remote (EU),REC-05,HM-044,2024-07-23,3,65500,Partially Filled,2024-09-08
+REQ-0188,Senior Sales Specialist,Sales,Senior,Sales,Amsterdam,REC-03,HM-021,2025-11-23,1,91500,Open,
+REQ-0189,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Remote (EU),REC-05,HM-031,2025-12-08,1,75500,Cancelled,
+REQ-0190,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Dublin,REC-01,HM-002,2026-02-05,1,31000,Filled,2026-03-09
+REQ-0191,Junior Operations Specialist,Operations,Junior,Operations,Amsterdam,REC-03,HM-005,2024-11-08,1,28500,Filled,2024-12-14
+REQ-0192,Junior Sales Specialist,Sales,Junior,Sales,Dublin,REC-04,HM-015,2026-03-09,1,47000,Filled,2026-05-03
+REQ-0193,Junior Engineering Engineer,Engineering,Junior,Engineering,Dublin,REC-04,HM-028,2026-05-15,1,53500,Filled,2026-06-07
+REQ-0194,Mid Operations Specialist,Operations,Mid,Operations,Berlin,REC-02,HM-010,2025-01-11,2,47000,Cancelled,
+REQ-0195,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Berlin,REC-02,HM-002,2026-09-29,1,52000,Open,
+REQ-0196,Senior Finance Specialist,Finance,Senior,Finance,Dublin,REC-04,HM-006,2026-02-23,1,82500,Cancelled,
+REQ-0197,Mid Engineering Engineer,Engineering,Mid,Engineering,Remote (EU),REC-05,HM-007,2025-11-10,1,90000,Open,
+REQ-0198,Mid Engineering Engineer,Engineering,Mid,Engineering,Remote (EU),REC-05,HM-004,2026-08-17,1,80500,Filled,2026-10-10
+REQ-0199,Senior Data Specialist,Data & Analytics,Senior,Data & Analytics,Berlin,REC-02,HM-023,2025-08-30,1,90500,Open,
+REQ-0200,Junior Engineering Engineer,Engineering,Junior,Engineering,Amsterdam,REC-03,HM-003,2025-05-19,1,56000,Filled,2025-07-12
+REQ-0201,Mid Operations Specialist,Operations,Mid,Operations,Remote (EU),REC-05,HM-041,2025-11-05,1,50500,Cancelled,
+REQ-0202,Senior Data Specialist,Data & Analytics,Senior,Data & Analytics,Dublin,REC-01,HM-045,2024-12-22,1,96000,Filled,2025-02-15
+REQ-0203,Mid Engineering Engineer,Engineering,Mid,Engineering,Berlin,REC-02,HM-042,2026-05-05,1,77500,Filled,2026-06-24
+REQ-0204,Mid Sales Specialist,Sales,Mid,Sales,Dublin,REC-04,HM-033,2024-07-23,1,61500,Open,
+REQ-0205,Mid Marketing Specialist,Marketing,Mid,Marketing,Berlin,REC-02,HM-026,2025-07-10,1,56000,Filled,2025-09-30
+REQ-0206,Mid People Specialist,People,Mid,People,Dublin,REC-01,HM-040,2026-01-02,1,50500,Filled,2026-02-16
+REQ-0207,Senior Engineering Engineer,Engineering,Senior,Engineering,Dublin,REC-04,HM-007,2025-06-07,1,119500,Filled,2025-08-12
+REQ-0208,Junior Sales Specialist,Sales,Junior,Sales,Remote (EU),REC-05,HM-019,2026-01-11,1,38000,Filled,2026-03-19
+REQ-0209,Senior Engineering Engineer,Engineering,Senior,Engineering,Amsterdam,REC-03,HM-025,2025-10-04,1,98500,Open,
+REQ-0210,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Amsterdam,REC-03,HM-012,2025-04-04,3,48500,Filled,2025-05-09
+REQ-0211,Junior Sales Specialist,Sales,Junior,Sales,Dublin,REC-01,HM-041,2026-01-21,3,43000,Partially Filled,2026-02-22
+REQ-0212,Mid Sales Specialist,Sales,Mid,Sales,Amsterdam,REC-03,HM-037,2025-01-22,1,59500,Open,
+REQ-0213,Mid Engineering Engineer,Engineering,Mid,Engineering,Remote (EU),REC-05,HM-021,2026-04-24,1,78500,Open,
+REQ-0214,Mid Operations Specialist,Operations,Mid,Operations,Dublin,REC-01,HM-043,2026-03-15,1,44000,Open,
+REQ-0215,Lead Customer Success Specialist,Customer Success,Lead,Customer Success,Amsterdam,REC-03,HM-029,2026-04-19,2,81500,Open,
+REQ-0216,Senior Sales Specialist,Sales,Senior,Sales,Dublin,REC-04,HM-011,2025-03-08,3,77000,Cancelled,
+REQ-0217,Senior Sales Specialist,Sales,Senior,Sales,Remote (EU),REC-05,HM-037,2024-11-19,3,85000,Open,
+REQ-0218,Mid Operations Specialist,Operations,Mid,Operations,Remote (EU),REC-05,HM-018,2024-10-28,1,49000,Open,
+REQ-0219,Junior Finance Specialist,Finance,Junior,Finance,Berlin,REC-02,HM-027,2025-07-07,1,35000,Filled,2025-10-01
+REQ-0220,Mid Finance Specialist,Finance,Mid,Finance,Amsterdam,REC-03,HM-019,2026-02-10,1,57500,Filled,2026-04-07
+REQ-0221,Mid Sales Specialist,Sales,Mid,Sales,Amsterdam,REC-03,HM-041,2026-06-04,1,60500,Open,
+REQ-0222,Senior Operations Specialist,Operations,Senior,Operations,Remote (EU),REC-05,HM-040,2025-10-12,1,61500,Cancelled,
+REQ-0223,Mid Sales Specialist,Sales,Mid,Sales,Amsterdam,REC-03,HM-043,2024-09-30,3,71500,Cancelled,
+REQ-0224,Senior Operations Specialist,Operations,Senior,Operations,Berlin,REC-02,HM-009,2025-07-12,3,61500,Partially Filled,2025-10-23
+REQ-0225,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Berlin,REC-02,HM-008,2025-05-13,1,54000,Cancelled,
+REQ-0226,Junior Marketing Specialist,Marketing,Junior,Marketing,Dublin,REC-04,HM-033,2026-09-30,1,42000,Open,
+REQ-0227,Senior Marketing Specialist,Marketing,Senior,Marketing,Dublin,REC-04,HM-042,2024-11-25,1,76500,Filled,2025-02-20
+REQ-0228,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Remote (EU),REC-05,HM-016,2024-07-05,1,71500,Cancelled,
+REQ-0229,Senior Engineering Engineer,Engineering,Senior,Engineering,Dublin,REC-04,HM-017,2024-09-21,1,113000,Filled,2024-11-28
+REQ-0230,Mid Sales Specialist,Sales,Mid,Sales,Amsterdam,REC-03,HM-003,2024-09-16,1,69500,Cancelled,
+REQ-0231,Senior Sales Specialist,Sales,Senior,Sales,Remote (EU),REC-05,HM-043,2024-08-15,1,84500,Open,
+REQ-0232,Mid Sales Specialist,Sales,Mid,Sales,Remote (EU),REC-05,HM-018,2025-04-02,1,57500,Open,
+REQ-0233,Mid Engineering Engineer,Engineering,Mid,Engineering,Amsterdam,REC-03,HM-018,2025-03-04,1,75000,Filled,2025-05-02
+REQ-0234,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-04,HM-037,2025-07-17,1,75000,Filled,2025-09-19
+REQ-0235,Lead Operations Specialist,Operations,Lead,Operations,Dublin,REC-04,HM-017,2026-02-14,2,79000,Partially Filled,2026-04-01
+REQ-0236,Mid Sales Specialist,Sales,Mid,Sales,Amsterdam,REC-03,HM-017,2025-01-08,3,70500,Partially Filled,2025-02-03
+REQ-0237,Mid Data Specialist,Data & Analytics,Mid,Data & Analytics,Dublin,REC-04,HM-003,2026-07-11,1,65500,Filled,2026-08-29
+REQ-0238,Senior Sales Specialist,Sales,Senior,Sales,Remote (EU),REC-05,HM-013,2026-09-28,1,84000,Open,
+REQ-0239,Senior Engineering Engineer,Engineering,Senior,Engineering,Amsterdam,REC-03,HM-018,2025-05-14,1,110000,Filled,2025-06-17
+REQ-0240,Lead Operations Specialist,Operations,Lead,Operations,Remote (EU),REC-05,HM-025,2025-11-13,1,71000,Open,
+REQ-0241,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-04,HM-018,2026-01-15,1,76500,Filled,2026-03-28
+REQ-0242,Junior Finance Specialist,Finance,Junior,Finance,Remote (EU),REC-05,HM-020,2026-08-14,1,42000,Open,
+REQ-0243,Mid Engineering Engineer,Engineering,Mid,Engineering,Amsterdam,REC-03,HM-001,2026-02-12,1,82500,Open,
+REQ-0244,Junior Engineering Engineer,Engineering,Junior,Engineering,Amsterdam,REC-03,HM-039,2026-10-16,1,60000,Open,
+REQ-0245,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Berlin,REC-02,HM-003,2025-01-27,1,73000,Filled,2025-02-24
+REQ-0246,Junior Engineering Engineer,Engineering,Junior,Engineering,Dublin,REC-04,HM-032,2026-06-18,1,59000,Filled,2026-08-01
+REQ-0247,Mid Sales Specialist,Sales,Mid,Sales,Remote (EU),REC-05,HM-020,2024-09-08,1,67500,Cancelled,
+REQ-0248,Mid Engineering Engineer,Engineering,Mid,Engineering,Remote (EU),REC-05,HM-028,2026-01-17,1,75500,Open,
+REQ-0249,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-01,HM-043,2024-09-09,1,84000,Cancelled,
+REQ-0250,Mid People Specialist,People,Mid,People,Berlin,REC-02,HM-023,2026-07-04,1,56000,Filled,2026-09-14
+REQ-0251,Senior Engineering Engineer,Engineering,Senior,Engineering,Dublin,REC-04,HM-020,2025-04-18,1,103500,Filled,2025-06-01
+REQ-0252,Mid Engineering Engineer,Engineering,Mid,Engineering,Berlin,REC-02,HM-007,2025-01-27,1,79000,Cancelled,
+REQ-0253,Lead Data Specialist,Data & Analytics,Lead,Data & Analytics,Remote (EU),REC-05,HM-017,2025-09-16,1,113500,Open,
+REQ-0254,Mid Sales Specialist,Sales,Mid,Sales,Dublin,REC-04,HM-014,2026-09-30,2,61000,Open,
+REQ-0255,Junior Sales Specialist,Sales,Junior,Sales,Berlin,REC-02,HM-024,2025-07-29,1,46500,Filled,2025-09-19
+REQ-0256,Lead Customer Success Specialist,Customer Success,Lead,Customer Success,Amsterdam,REC-03,HM-006,2025-01-15,3,92500,Open,
+REQ-0257,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-01,HM-045,2025-08-11,1,75000,Filled,2025-10-03
+REQ-0258,Senior Finance Specialist,Finance,Senior,Finance,Amsterdam,REC-03,HM-027,2025-11-01,1,73000,Filled,2025-11-27
+REQ-0259,Senior Engineering Engineer,Engineering,Senior,Engineering,Berlin,REC-02,HM-015,2025-12-18,1,112000,Filled,2026-04-07
+REQ-0260,Senior Marketing Specialist,Marketing,Senior,Marketing,Remote (EU),REC-05,HM-011,2026-05-09,1,85500,Open,
+REQ-0261,Senior Engineering Engineer,Engineering,Senior,Engineering,Dublin,REC-01,HM-010,2024-08-10,1,110000,Filled,2024-09-18
+REQ-0262,Junior Finance Specialist,Finance,Junior,Finance,Dublin,REC-04,HM-022,2025-05-15,1,46500,Filled,2025-06-08
+REQ-0263,Junior Data Specialist,Data & Analytics,Junior,Data & Analytics,Dublin,REC-04,HM-014,2026-10-31,1,44500,Open,
+REQ-0264,Mid Finance Specialist,Finance,Mid,Finance,Berlin,REC-02,HM-032,2025-03-12,1,53500,Cancelled,
+REQ-0265,Lead Operations Specialist,Operations,Lead,Operations,Dublin,REC-04,HM-036,2026-06-09,1,73000,Open,
+REQ-0266,Lead Engineering Engineer,Engineering,Lead,Engineering,Dublin,REC-01,HM-022,2024-11-10,1,137000,Filled,2025-01-12
+REQ-0267,Senior Data Specialist,Data & Analytics,Senior,Data & Analytics,Dublin,REC-01,HM-021,2025-03-20,1,89500,Open,
+REQ-0268,Junior Sales Specialist,Sales,Junior,Sales,Dublin,REC-01,HM-013,2026-02-03,1,41500,Open,
+REQ-0269,Lead Marketing Specialist,Marketing,Lead,Marketing,Berlin,REC-02,HM-031,2024-11-06,1,92500,Cancelled,
+REQ-0270,Junior Sales Specialist,Sales,Junior,Sales,Amsterdam,REC-03,HM-004,2026-09-01,1,38500,Open,
+REQ-0271,Senior Sales Specialist,Sales,Senior,Sales,Dublin,REC-04,HM-010,2024-09-19,1,95000,Open,
+REQ-0272,Mid Sales Specialist,Sales,Mid,Sales,Dublin,REC-04,HM-026,2026-09-25,2,67000,Open,
+REQ-0273,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Remote (EU),REC-05,HM-001,2025-08-09,2,32000,Partially Filled,2025-09-16
+REQ-0274,Mid Data Specialist,Data & Analytics,Mid,Data & Analytics,Remote (EU),REC-05,HM-044,2026-02-19,1,75000,Filled,2026-04-01
+REQ-0275,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Remote (EU),REC-05,HM-042,2024-12-16,1,33000,Cancelled,
+REQ-0276,Mid Engineering Engineer,Engineering,Mid,Engineering,Berlin,REC-02,HM-029,2025-01-18,1,79000,Filled,2025-03-04
+REQ-0277,Junior Marketing Specialist,Marketing,Junior,Marketing,Berlin,REC-02,HM-001,2024-10-17,1,41500,Filled,2024-12-10
+REQ-0278,Mid Data Specialist,Data & Analytics,Mid,Data & Analytics,Amsterdam,REC-03,HM-041,2026-08-24,1,72000,Open,
+REQ-0279,Mid Engineering Engineer,Engineering,Mid,Engineering,Amsterdam,REC-03,HM-029,2024-08-15,1,77500,Open,
+REQ-0280,Mid Sales Specialist,Sales,Mid,Sales,Dublin,REC-04,HM-043,2026-02-13,1,63500,Open,
+REQ-0281,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Remote (EU),REC-05,HM-030,2026-01-07,1,49000,Cancelled,
+REQ-0282,Junior Sales Specialist,Sales,Junior,Sales,Dublin,REC-04,HM-026,2026-03-30,2,39500,Filled,2026-04-28
+REQ-0283,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-01,HM-027,2026-08-09,1,74000,Filled,2026-10-06
+REQ-0284,Mid Engineering Engineer,Engineering,Mid,Engineering,Remote (EU),REC-05,HM-037,2024-07-05,1,69000,Open,
+REQ-0285,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Dublin,REC-04,HM-029,2026-02-23,2,47000,Partially Filled,2026-05-04
+REQ-0286,Mid People Specialist,People,Mid,People,Dublin,REC-01,HM-016,2025-03-27,1,52000,Cancelled,
+REQ-0287,Mid Finance Specialist,Finance,Mid,Finance,Remote (EU),REC-05,HM-002,2025-09-12,1,58500,Open,
+REQ-0288,Mid Operations Specialist,Operations,Mid,Operations,Remote (EU),REC-05,HM-012,2026-09-11,1,46500,Open,
+REQ-0289,Mid Engineering Engineer,Engineering,Mid,Engineering,Remote (EU),REC-05,HM-001,2024-12-28,1,84500,Cancelled,
+REQ-0290,Junior Data Specialist,Data & Analytics,Junior,Data & Analytics,Dublin,REC-01,HM-042,2025-09-19,1,49000,Filled,2025-11-02
+REQ-0291,Mid Sales Specialist,Sales,Mid,Sales,Berlin,REC-02,HM-003,2026-09-02,3,62500,Partially Filled,2026-10-21
+REQ-0292,Senior People Specialist,People,Senior,People,Dublin,REC-01,HM-022,2024-08-09,1,78000,Cancelled,
+REQ-0293,Mid People Specialist,People,Mid,People,Berlin,REC-02,HM-037,2025-11-14,1,51500,Filled,2025-12-23
+REQ-0294,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Berlin,REC-02,HM-020,2025-03-26,1,43500,Open,
+REQ-0295,Senior Marketing Specialist,Marketing,Senior,Marketing,Remote (EU),REC-05,HM-018,2025-05-20,1,78000,Filled,2025-08-11
+REQ-0296,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Dublin,REC-01,HM-040,2026-09-23,1,46500,Open,
+REQ-0297,Junior Engineering Engineer,Engineering,Junior,Engineering,Berlin,REC-02,HM-005,2024-10-15,1,55000,Cancelled,
+REQ-0298,Junior Data Specialist,Data & Analytics,Junior,Data & Analytics,Amsterdam,REC-03,HM-042,2025-02-09,1,56500,Filled,2025-03-24
+REQ-0299,Lead Data Specialist,Data & Analytics,Lead,Data & Analytics,Remote (EU),REC-05,HM-026,2026-02-19,1,131500,Cancelled,
+REQ-0300,Senior Operations Specialist,Operations,Senior,Operations,Dublin,REC-04,HM-038,2025-02-20,1,66000,Filled,2025-04-08
+REQ-0301,Junior Sales Specialist,Sales,Junior,Sales,Amsterdam,REC-03,HM-019,2026-07-29,1,41500,Filled,2026-09-07
+REQ-0302,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-01,HM-020,2026-05-03,1,78500,Filled,2026-05-28
+REQ-0303,Senior Engineering Engineer,Engineering,Senior,Engineering,Amsterdam,REC-03,HM-037,2024-08-25,1,102500,Cancelled,
+REQ-0304,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Remote (EU),REC-05,HM-013,2025-01-10,3,35000,Partially Filled,2025-02-20
+REQ-0305,Mid Data Specialist,Data & Analytics,Mid,Data & Analytics,Amsterdam,REC-03,HM-045,2024-10-14,1,76000,Filled,2024-11-11
+REQ-0306,Senior Operations Specialist,Operations,Senior,Operations,Amsterdam,REC-03,HM-013,2025-06-15,2,63500,Open,
+REQ-0307,Mid Engineering Engineer,Engineering,Mid,Engineering,Remote (EU),REC-05,HM-039,2026-01-22,1,82000,Cancelled,
+REQ-0308,Junior Sales Specialist,Sales,Junior,Sales,Berlin,REC-02,HM-021,2025-10-26,2,40000,Filled,2025-12-07
+REQ-0309,Senior Finance Specialist,Finance,Senior,Finance,Remote (EU),REC-05,HM-003,2024-10-08,1,82500,Filled,2024-11-29
+REQ-0310,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Dublin,REC-04,HM-025,2024-12-12,1,37500,Cancelled,
+REQ-0311,Senior Data Specialist,Data & Analytics,Senior,Data & Analytics,Dublin,REC-01,HM-038,2025-01-13,1,96500,Open,
+REQ-0312,Mid Sales Specialist,Sales,Mid,Sales,Berlin,REC-02,HM-023,2026-10-31,2,55500,Open,
+REQ-0313,Junior Operations Specialist,Operations,Junior,Operations,Dublin,REC-04,HM-032,2026-05-05,1,32000,Open,
+REQ-0314,Mid Engineering Engineer,Engineering,Mid,Engineering,Remote (EU),REC-05,HM-018,2024-10-14,1,78500,Filled,2024-11-15
+REQ-0315,Senior Operations Specialist,Operations,Senior,Operations,Berlin,REC-02,HM-039,2026-08-06,1,66000,Filled,2026-09-11
+REQ-0316,Mid Data Specialist,Data & Analytics,Mid,Data & Analytics,Amsterdam,REC-03,HM-012,2025-10-13,1,64500,Open,
+REQ-0317,Mid Sales Specialist,Sales,Mid,Sales,Dublin,REC-01,HM-038,2025-10-03,2,59000,Partially Filled,2025-11-28
+REQ-0318,Junior Engineering Engineer,Engineering,Junior,Engineering,Dublin,REC-04,HM-043,2026-01-31,1,53500,Filled,2026-03-21
+REQ-0319,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Dublin,REC-04,HM-029,2024-10-30,1,63000,Filled,2024-11-26
+REQ-0320,Mid Finance Specialist,Finance,Mid,Finance,Remote (EU),REC-05,HM-008,2026-06-20,1,62500,Open,
+REQ-0321,Mid Engineering Engineer,Engineering,Mid,Engineering,Berlin,REC-02,HM-034,2026-10-14,1,86500,Open,
+REQ-0322,Mid Engineering Engineer,Engineering,Mid,Engineering,Remote (EU),REC-05,HM-042,2025-03-08,1,69500,Filled,2025-04-13
+REQ-0323,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Berlin,REC-02,HM-019,2026-02-27,2,35500,Filled,2026-04-07
+REQ-0324,Mid Engineering Engineer,Engineering,Mid,Engineering,Remote (EU),REC-05,HM-033,2025-04-04,1,81500,Filled,2025-05-13
+REQ-0325,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Dublin,REC-04,HM-021,2026-05-19,1,43000,Filled,2026-07-01
+REQ-0326,Junior Engineering Engineer,Engineering,Junior,Engineering,Dublin,REC-01,HM-021,2025-08-01,1,54000,Filled,2025-09-08
+REQ-0327,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-01,HM-021,2025-04-23,1,80500,Filled,2025-05-26
+REQ-0328,Senior Operations Specialist,Operations,Senior,Operations,Dublin,REC-04,HM-006,2024-07-15,1,68500,Filled,2024-09-26
+REQ-0329,Junior Sales Specialist,Sales,Junior,Sales,Dublin,REC-01,HM-010,2024-11-05,2,44500,Open,
+REQ-0330,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Berlin,REC-02,HM-006,2025-09-13,1,59500,Open,
+REQ-0331,Junior Finance Specialist,Finance,Junior,Finance,Remote (EU),REC-05,HM-021,2025-07-20,1,41500,Open,
+REQ-0332,Mid Finance Specialist,Finance,Mid,Finance,Dublin,REC-04,HM-017,2026-09-15,1,62000,Open,
+REQ-0333,Senior Engineering Engineer,Engineering,Senior,Engineering,Remote (EU),REC-05,HM-004,2026-06-25,1,108500,Open,
+REQ-0334,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Amsterdam,REC-03,HM-034,2024-09-06,2,69500,Partially Filled,2024-10-09
+REQ-0335,Lead People Specialist,People,Lead,People,Amsterdam,REC-03,HM-031,2026-10-01,1,86000,Open,
+REQ-0336,Senior Marketing Specialist,Marketing,Senior,Marketing,Amsterdam,REC-03,HM-001,2024-12-19,1,73000,Open,
+REQ-0337,Junior Engineering Engineer,Engineering,Junior,Engineering,Berlin,REC-02,HM-044,2024-09-23,1,55000,Filled,2024-10-24
+REQ-0338,Mid Data Specialist,Data & Analytics,Mid,Data & Analytics,Dublin,REC-04,HM-021,2026-08-09,1,79000,Filled,2026-09-24
+REQ-0339,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Berlin,REC-02,HM-036,2026-01-02,1,32000,Filled,2026-02-03
+REQ-0340,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Remote (EU),REC-05,HM-041,2026-02-15,1,65500,Filled,2026-03-26
+REQ-0341,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Dublin,REC-01,HM-043,2024-08-28,1,44000,Cancelled,
+REQ-0342,Junior Data Specialist,Data & Analytics,Junior,Data & Analytics,Dublin,REC-04,HM-024,2026-01-01,1,49000,Filled,2026-02-19
+REQ-0343,Senior Data Specialist,Data & Analytics,Senior,Data & Analytics,Dublin,REC-04,HM-016,2025-10-07,1,95500,Filled,2025-11-17
+REQ-0344,Mid People Specialist,People,Mid,People,Berlin,REC-02,HM-027,2025-03-26,1,47000,Filled,2025-04-29
+REQ-0345,Lead Sales Specialist,Sales,Lead,Sales,Berlin,REC-02,HM-029,2024-12-31,1,124000,Open,
+REQ-0346,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Dublin,REC-04,HM-011,2025-08-01,2,33500,Cancelled,
+REQ-0347,Junior Data Specialist,Data & Analytics,Junior,Data & Analytics,Berlin,REC-02,HM-005,2025-01-23,1,49000,Filled,2025-03-07
+REQ-0348,Mid Engineering Engineer,Engineering,Mid,Engineering,Berlin,REC-02,HM-003,2024-11-04,1,67500,Open,
+REQ-0349,Senior Marketing Specialist,Marketing,Senior,Marketing,Dublin,REC-01,HM-042,2024-12-03,1,83500,Cancelled,
+REQ-0350,Senior Finance Specialist,Finance,Senior,Finance,Dublin,REC-01,HM-019,2025-01-04,1,73500,Cancelled,
+REQ-0351,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Dublin,REC-01,HM-003,2026-01-27,2,56500,Open,
+REQ-0352,Mid Marketing Specialist,Marketing,Mid,Marketing,Dublin,REC-01,HM-044,2026-02-19,1,56000,Cancelled,
+REQ-0353,Junior Sales Specialist,Sales,Junior,Sales,Dublin,REC-04,HM-028,2025-11-07,3,43000,Partially Filled,2026-01-14
+REQ-0354,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Dublin,REC-01,HM-033,2025-08-27,1,35500,Filled,2025-10-13
+REQ-0355,Lead Marketing Specialist,Marketing,Lead,Marketing,Amsterdam,REC-03,HM-032,2026-08-15,1,89000,Open,
+REQ-0356,Mid Sales Specialist,Sales,Mid,Sales,Remote (EU),REC-05,HM-020,2026-04-01,3,59500,Filled,2026-05-31
+REQ-0357,Junior Data Specialist,Data & Analytics,Junior,Data & Analytics,Dublin,REC-01,HM-014,2025-05-04,1,49000,Filled,2025-06-24
+REQ-0358,Senior Engineering Engineer,Engineering,Senior,Engineering,Berlin,REC-02,HM-025,2025-10-11,1,125000,Filled,2026-01-21
+REQ-0359,Senior Sales Specialist,Sales,Senior,Sales,Dublin,REC-01,HM-021,2026-02-03,1,88500,Cancelled,
+REQ-0360,Mid Sales Specialist,Sales,Mid,Sales,Amsterdam,REC-03,HM-001,2026-01-16,2,60000,Cancelled,
+REQ-0361,Lead Data Specialist,Data & Analytics,Lead,Data & Analytics,Dublin,REC-01,HM-004,2025-06-19,1,113500,Filled,2025-08-12
+REQ-0362,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Amsterdam,REC-03,HM-020,2026-04-14,1,34000,Open,
+REQ-0363,Mid Operations Specialist,Operations,Mid,Operations,Dublin,REC-01,HM-021,2026-04-18,1,44500,Open,
+REQ-0364,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Dublin,REC-04,HM-022,2026-09-06,2,73000,Open,
+REQ-0365,Junior Engineering Engineer,Engineering,Junior,Engineering,Dublin,REC-01,HM-042,2025-11-22,1,54500,Cancelled,
+REQ-0366,Mid Finance Specialist,Finance,Mid,Finance,Remote (EU),REC-05,HM-018,2025-01-02,1,56500,Open,
+REQ-0367,Junior Operations Specialist,Operations,Junior,Operations,Amsterdam,REC-03,HM-043,2025-02-13,1,28500,Filled,2025-06-09
+REQ-0368,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Dublin,REC-01,HM-019,2026-08-11,1,36000,Open,
+REQ-0369,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Amsterdam,REC-03,HM-028,2025-05-18,1,53000,Cancelled,
+REQ-0370,Junior Marketing Specialist,Marketing,Junior,Marketing,Amsterdam,REC-03,HM-035,2024-09-24,1,39000,Cancelled,
+REQ-0371,Junior Sales Specialist,Sales,Junior,Sales,Berlin,REC-02,HM-033,2025-02-19,2,47000,Cancelled,
+REQ-0372,Junior Finance Specialist,Finance,Junior,Finance,Berlin,REC-02,HM-045,2025-01-24,1,43000,Filled,2025-03-25
+REQ-0373,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-01,HM-040,2024-10-13,1,84500,Filled,2024-11-16
+REQ-0374,Junior Sales Specialist,Sales,Junior,Sales,Dublin,REC-04,HM-012,2024-10-17,2,45000,Filled,2024-12-03
+REQ-0375,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Amsterdam,REC-03,HM-021,2024-09-17,1,48500,Cancelled,
+REQ-0376,Senior Sales Specialist,Sales,Senior,Sales,Amsterdam,REC-03,HM-044,2026-09-15,1,92000,Open,
+REQ-0377,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-04,HM-014,2025-11-30,1,82000,Filled,2026-01-22
+REQ-0378,Mid Sales Specialist,Sales,Mid,Sales,Dublin,REC-04,HM-040,2025-09-21,1,57000,Filled,2025-10-17
+REQ-0379,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-01,HM-013,2025-12-18,1,84500,Filled,2026-01-19
+REQ-0380,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Dublin,REC-04,HM-043,2025-07-29,1,33500,Open,
+REQ-0381,Mid Operations Specialist,Operations,Mid,Operations,Dublin,REC-01,HM-011,2025-02-11,1,44000,Filled,2025-03-09
+REQ-0382,Mid Operations Specialist,Operations,Mid,Operations,Dublin,REC-01,HM-030,2026-08-08,1,44500,Filled,2026-09-29
+REQ-0383,Mid Finance Specialist,Finance,Mid,Finance,Dublin,REC-04,HM-031,2025-05-19,1,51500,Filled,2025-08-22
+REQ-0384,Senior Sales Specialist,Sales,Senior,Sales,Remote (EU),REC-05,HM-039,2026-10-01,1,78500,Open,
+REQ-0385,Mid Finance Specialist,Finance,Mid,Finance,Dublin,REC-01,HM-029,2026-07-05,1,59500,Filled,2026-08-18
+REQ-0386,Senior Engineering Engineer,Engineering,Senior,Engineering,Dublin,REC-04,HM-015,2025-01-20,1,109500,Filled,2025-02-22
+REQ-0387,Senior Sales Specialist,Sales,Senior,Sales,Dublin,REC-01,HM-017,2026-01-11,3,87000,Open,
+REQ-0388,Mid People Specialist,People,Mid,People,Dublin,REC-01,HM-036,2024-10-01,1,46500,Filled,2024-11-20
+REQ-0389,Junior Operations Specialist,Operations,Junior,Operations,Berlin,REC-02,HM-028,2025-01-08,1,31500,Filled,2025-02-03
+REQ-0390,Mid Sales Specialist,Sales,Mid,Sales,Remote (EU),REC-05,HM-003,2025-05-17,3,57500,Filled,2025-06-26
+REQ-0391,Lead Customer Success Specialist,Customer Success,Lead,Customer Success,Amsterdam,REC-03,HM-022,2025-06-09,2,83500,Open,
+REQ-0392,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Remote (EU),REC-05,HM-009,2024-10-12,1,45000,Cancelled,
+REQ-0393,Mid Operations Specialist,Operations,Mid,Operations,Dublin,REC-04,HM-006,2024-10-15,3,47500,Partially Filled,2024-11-24
+REQ-0394,Mid Operations Specialist,Operations,Mid,Operations,Dublin,REC-04,HM-034,2026-05-04,2,48500,Partially Filled,2026-06-24
+REQ-0395,Mid Engineering Engineer,Engineering,Mid,Engineering,Berlin,REC-02,HM-011,2026-09-03,1,80500,Filled,2026-10-23
+REQ-0396,Junior Data Specialist,Data & Analytics,Junior,Data & Analytics,Berlin,REC-02,HM-011,2024-09-04,1,51500,Filled,2024-10-02
+REQ-0397,Mid Engineering Engineer,Engineering,Mid,Engineering,Dublin,REC-01,HM-014,2024-09-06,1,83000,Filled,2024-10-25
+REQ-0398,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Dublin,REC-04,HM-045,2026-01-22,1,42500,Filled,2026-03-12
+REQ-0399,Senior Marketing Specialist,Marketing,Senior,Marketing,Remote (EU),REC-05,HM-028,2026-09-17,1,82000,Open,
+REQ-0400,Mid Engineering Engineer,Engineering,Mid,Engineering,Amsterdam,REC-03,HM-039,2024-10-27,1,79000,Filled,2024-12-02
+REQ-0401,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Dublin,REC-04,HM-028,2025-01-08,3,60500,Filled,2025-03-22
+REQ-0402,Mid People Specialist,People,Mid,People,Dublin,REC-04,HM-021,2026-08-10,1,56000,Open,
+REQ-0403,Senior Engineering Engineer,Engineering,Senior,Engineering,Amsterdam,REC-03,HM-031,2026-03-22,1,106500,Cancelled,
+REQ-0404,Mid Data Specialist,Data & Analytics,Mid,Data & Analytics,Amsterdam,REC-03,HM-017,2025-09-06,1,73500,Cancelled,
+REQ-0405,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Berlin,REC-02,HM-023,2025-01-09,1,69500,Cancelled,
+REQ-0406,Mid Engineering Engineer,Engineering,Mid,Engineering,Amsterdam,REC-03,HM-009,2024-10-28,1,75000,Cancelled,
+REQ-0407,Lead Data Specialist,Data & Analytics,Lead,Data & Analytics,Amsterdam,REC-03,HM-044,2026-09-04,1,116500,Filled,2026-10-14
+REQ-0408,Lead Operations Specialist,Operations,Lead,Operations,Berlin,REC-02,HM-026,2025-07-16,1,85500,Cancelled,
+REQ-0409,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Remote (EU),REC-05,HM-044,2026-02-14,1,48500,Cancelled,
+REQ-0410,Mid Data Specialist,Data & Analytics,Mid,Data & Analytics,Remote (EU),REC-05,HM-010,2025-09-08,1,70500,Filled,2025-10-21
+REQ-0411,Junior Sales Specialist,Sales,Junior,Sales,Dublin,REC-01,HM-032,2024-12-28,1,42500,Filled,2025-01-21
+REQ-0412,Mid Marketing Specialist,Marketing,Mid,Marketing,Dublin,REC-01,HM-001,2026-09-02,1,55000,Open,
+REQ-0413,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Berlin,REC-02,HM-005,2024-09-04,3,47000,Open,
+REQ-0414,Junior People Specialist,People,Junior,People,Dublin,REC-01,HM-037,2024-09-28,1,36000,Filled,2024-10-23
+REQ-0415,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Remote (EU),REC-05,HM-023,2024-09-29,1,35000,Filled,2024-11-01
+REQ-0416,Mid Engineering Engineer,Engineering,Mid,Engineering,Berlin,REC-02,HM-016,2024-11-26,1,76500,Cancelled,
+REQ-0417,Mid Sales Specialist,Sales,Mid,Sales,Remote (EU),REC-05,HM-026,2026-08-21,1,55000,Open,
+REQ-0418,Senior Engineering Engineer,Engineering,Senior,Engineering,Berlin,REC-02,HM-007,2024-10-25,1,111000,Filled,2024-12-10
+REQ-0419,Lead Engineering Engineer,Engineering,Lead,Engineering,Amsterdam,REC-03,HM-023,2024-10-10,1,140500,Cancelled,
+REQ-0420,Junior Data Specialist,Data & Analytics,Junior,Data & Analytics,Berlin,REC-02,HM-019,2025-10-12,1,42500,Filled,2025-11-10
+REQ-0421,Mid Sales Specialist,Sales,Mid,Sales,Remote (EU),REC-05,HM-002,2026-08-04,2,70000,Open,
+REQ-0422,Senior Engineering Engineer,Engineering,Senior,Engineering,Amsterdam,REC-03,HM-020,2026-04-24,1,101500,Filled,2026-05-26
+REQ-0423,Junior Customer Success Specialist,Customer Success,Junior,Customer Success,Dublin,REC-04,HM-024,2025-09-22,1,30000,Open,
+REQ-0424,Mid Marketing Specialist,Marketing,Mid,Marketing,Remote (EU),REC-05,HM-013,2026-10-24,1,59500,Open,
+REQ-0425,Senior People Specialist,People,Senior,People,Berlin,REC-02,HM-028,2024-09-04,1,79000,Open,
+REQ-0426,Senior Engineering Engineer,Engineering,Senior,Engineering,Berlin,REC-02,HM-002,2024-07-20,1,97500,Filled,2024-09-11
+REQ-0427,Senior Sales Specialist,Sales,Senior,Sales,Dublin,REC-04,HM-018,2025-05-28,2,83000,Partially Filled,2025-06-21
+REQ-0428,Lead Engineering Engineer,Engineering,Lead,Engineering,Amsterdam,REC-03,HM-040,2025-10-19,1,127500,Cancelled,
+REQ-0429,Junior Finance Specialist,Finance,Junior,Finance,Dublin,REC-01,HM-023,2026-02-05,1,46500,Filled,2026-03-12
+REQ-0430,Mid Operations Specialist,Operations,Mid,Operations,Amsterdam,REC-03,HM-011,2026-02-08,1,47000,Cancelled,
+REQ-0431,Junior People Specialist,People,Junior,People,Dublin,REC-04,HM-005,2025-03-29,1,34500,Filled,2025-05-08
+REQ-0432,Junior Engineering Engineer,Engineering,Junior,Engineering,Berlin,REC-02,HM-038,2025-12-09,1,60000,Filled,2026-03-22
+REQ-0433,Mid Engineering Engineer,Engineering,Mid,Engineering,Berlin,REC-02,HM-028,2026-06-15,1,84000,Filled,2026-08-07
+REQ-0434,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Berlin,REC-02,HM-039,2026-07-16,1,65000,Open,
+REQ-0435,Junior Engineering Engineer,Engineering,Junior,Engineering,Amsterdam,REC-03,HM-035,2026-09-14,1,51500,Filled,2026-10-24
+REQ-0436,Junior Marketing Specialist,Marketing,Junior,Marketing,Remote (EU),REC-05,HM-020,2025-02-12,1,36500,Cancelled,
+REQ-0437,Junior Sales Specialist,Sales,Junior,Sales,Dublin,REC-04,HM-016,2025-03-08,1,47000,Open,
+REQ-0438,Senior Sales Specialist,Sales,Senior,Sales,Amsterdam,REC-03,HM-019,2026-08-29,3,85500,Partially Filled,2026-09-24
+REQ-0439,Junior Data Specialist,Data & Analytics,Junior,Data & Analytics,Amsterdam,REC-03,HM-039,2026-02-27,1,47500,Filled,2026-04-21
+REQ-0440,Junior Sales Specialist,Sales,Junior,Sales,Dublin,REC-04,HM-025,2026-05-14,3,40000,Filled,2026-07-30
+REQ-0441,Senior Engineering Engineer,Engineering,Senior,Engineering,Berlin,REC-02,HM-031,2025-05-20,1,110500,Cancelled,
+REQ-0442,Junior Engineering Engineer,Engineering,Junior,Engineering,Dublin,REC-01,HM-022,2025-10-03,1,56500,Filled,2025-10-31
+REQ-0443,Mid Finance Specialist,Finance,Mid,Finance,Remote (EU),REC-05,HM-025,2026-09-15,1,61500,Open,
+REQ-0444,Senior Customer Success Specialist,Customer Success,Senior,Customer Success,Berlin,REC-02,HM-033,2024-09-06,3,66000,Partially Filled,2024-10-02
+REQ-0445,Lead Finance Specialist,Finance,Lead,Finance,Dublin,REC-01,HM-032,2026-03-18,1,97000,Open,
+REQ-0446,Junior Sales Specialist,Sales,Junior,Sales,Dublin,REC-04,HM-038,2024-09-08,2,41000,Partially Filled,2024-10-17
+REQ-0447,Junior People Specialist,People,Junior,People,Remote (EU),REC-05,HM-014,2025-04-16,1,36000,Filled,2025-05-24
+REQ-0448,Junior Engineering Engineer,Engineering,Junior,Engineering,Amsterdam,REC-03,HM-037,2025-03-21,1,59000,Filled,2025-05-13
+REQ-0449,Mid Engineering Engineer,Engineering,Mid,Engineering,Amsterdam,REC-03,HM-030,2025-12-30,1,87000,Open,
+REQ-0450,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Amsterdam,REC-03,HM-001,2025-04-13,1,54500,Filled,2025-05-04
+REQ-0451,Mid Engineering Engineer,Engineering,Mid,Engineering,Berlin,REC-02,HM-010,2025-05-11,1,83500,Filled,2025-08-22
+REQ-0452,Lead Engineering Engineer,Engineering,Lead,Engineering,Dublin,REC-04,HM-034,2026-03-14,1,143000,Open,
+REQ-0453,Lead Customer Success Specialist,Customer Success,Lead,Customer Success,Dublin,REC-04,HM-027,2024-09-17,1,75500,Filled,2024-10-06
+REQ-0454,Junior Sales Specialist,Sales,Junior,Sales,Dublin,REC-04,HM-030,2026-01-06,1,41500,Cancelled,
+REQ-0455,Junior Finance Specialist,Finance,Junior,Finance,Berlin,REC-02,HM-003,2025-09-08,1,38000,Filled,2025-10-03
+REQ-0456,Junior Engineering Engineer,Engineering,Junior,Engineering,Dublin,REC-01,HM-027,2026-04-20,1,51500,Filled,2026-05-17
+REQ-0457,Mid Operations Specialist,Operations,Mid,Operations,Dublin,REC-04,HM-015,2024-12-29,1,40000,Open,
+REQ-0458,Mid Finance Specialist,Finance,Mid,Finance,Remote (EU),REC-05,HM-020,2024-10-30,1,63000,Cancelled,
+REQ-0459,Mid Engineering Engineer,Engineering,Mid,Engineering,Remote (EU),REC-05,HM-020,2025-10-04,1,79000,Filled,2025-11-11
+REQ-0460,Mid Customer Success Specialist,Customer Success,Mid,Customer Success,Amsterdam,REC-03,HM-041,2026-09-08,1,52000,Open,

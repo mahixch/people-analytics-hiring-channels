@@ -1,0 +1,8 @@
+source_channel,cost_model,cost_amount,cost_note
+Job Board,per_hire,600,Amortised job-board subscription per hire
+Agency,pct_salary,0.2,"Contingency fee, 20% of first-year base"
+Sourced,per_hire,1400,Sourcing tooling and recruiter time
+Careers Site,per_hire,180,"Careers-site hosting, amortised"
+Referral,per_hire,2000,Employee referral bonus
+University,per_hire,900,"Campus events, amortised per hire"
+Unknown,per_hire,0,Source not captured in ATS
