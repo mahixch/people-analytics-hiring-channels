@@ -16,7 +16,7 @@ person is still there.
 
 ## The dashboard
 
-[![Hiring Channel Economics dashboard](powerbi/dashboard.png)](https://app.powerbi.com/view?r=eyJrIjoiNjkyNTIyZjgtMzljNi00ZDdmLWExMDktMjBkNzM4ZTQ2YmU1IiwidCI6IjUyM2UwZDBjLTg4ZGEtNDc2Ni1hZDhmLTNiNzU2MmNkMzFmNyJ9)
+[![Hiring Channel Economics dashboard](dashboard.png)](https://app.powerbi.com/view?r=eyJrIjoiNjkyNTIyZjgtMzljNi00ZDdmLWExMDktMjBkNzM4ZTQ2YmU1IiwidCI6IjUyM2UwZDBjLTg4ZGEtNDc2Ni1hZDhmLTNiNzU2MmNkMzFmNyJ9)
 
 **[Open the live dashboard →](https://app.powerbi.com/view?r=eyJrIjoiNjkyNTIyZjgtMzljNi00ZDdmLWExMDktMjBkNzM4ZTQ2YmU1IiwidCI6IjUyM2UwZDBjLTg4ZGEtNDc2Ni1hZDhmLTNiNzU2MmNkMzFmNyJ9)**
 Built in Power BI on SQL views, published to web — no sign-in required.
