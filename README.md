@@ -3,7 +3,7 @@
 **The question:** our fastest-growing hiring channel is also our most expensive.
 Is it worth it?
 
-**The answer:** no. The agency channel supplies **17.6% of hires** but consumes
+**The answer:** no. The agency channel supplies **18% of hires** but consumes
 **64% of a €851k recruiting budget**, and its hires leave at **32.3% within the
 first year** against a company rate of **15.5%**. Correcting for that churn, an
 agency hire costs **€24,532 per person still employed at twelve months** —
@@ -14,14 +14,26 @@ person is still there.
 
 ---
 
+## The dashboard
+
+[![Hiring Channel Economics dashboard](powerbi/dashboard.png)](https://app.powerbi.com/view?r=eyJrIjoiNjkyNTIyZjgtMzljNi00ZDdmLWExMDktMjBkNzM4ZTQ2YmU1IiwidCI6IjUyM2UwZDBjLTg4ZGEtNDc2Ni1hZDhmLTNiNzU2MmNkMzFmNyJ9)
+
+**[Open the live dashboard →](https://app.powerbi.com/view?r=eyJrIjoiNjkyNTIyZjgtMzljNi00ZDdmLWExMDktMjBkNzM4ZTQ2YmU1IiwidCI6IjUyM2UwZDBjLTg4ZGEtNDc2Ni1hZDhmLTNiNzU2MmNkMzFmNyJ9)**
+Built in Power BI on SQL views, published to web — no sign-in required.
+
+---
+
 ## See it in two minutes
 
 | | |
 |---|---|
-| **Dashboard** | `powerbi/` — *(add your published Power BI link here)* |
 | **The writeup** | [`docs/FINDINGS.md`](docs/FINDINGS.md) — question → method → finding → recommendation |
-| **The SQL** | [`sql/`](sql/) — eight annotated files, start with [`08_source_quality_vs_retention.sql`](sql/08_source_quality_vs_retention.sql) |
+| **The SQL** | [`sql/`](sql/) — ten annotated files, start with [`08_source_quality_vs_retention.sql`](sql/08_source_quality_vs_retention.sql) |
 | **The data** | [`data/generate_hr_data.py`](data/generate_hr_data.py) — synthetic, documented, reproducible |
+| **The BI model** | [`sql/09_views_for_powerbi.sql`](sql/09_views_for_powerbi.sql) and [`powerbi/BUILD_WALKTHROUGH.md`](powerbi/BUILD_WALKTHROUGH.md) — why the logic lives in SQL, not DAX |
+
+Figures exclude the 2.5% of applications with no source attribution recorded;
+see [`sql/01_data_quality_checks.sql`](sql/01_data_quality_checks.sql).
 
 ---
 
@@ -45,7 +57,7 @@ person is still there.
 ## The three findings
 
 **1. The agency channel is value-destroying at current volume.**
-17.6% of hires, 64% of spend, 32.3% first-year attrition. €24,532 per retained
+18% of hires, 64% of spend, 32.3% first-year attrition. €24,532 per retained
 hire against €3,768 for referrals.
 
 **2. Hiring manager review is the bottleneck, and it is seasonal.**

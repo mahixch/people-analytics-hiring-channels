@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.duckdb
+*.duckdb.wal
+*.pbix
+.DS_Store
+.venv/
+
+# Personal job-search material - not for a public portfolio repo
+docs/JOB_SEARCH_ASSETS.md
