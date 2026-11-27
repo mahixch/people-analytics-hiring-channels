@@ -25,24 +25,66 @@
 -- the cost-per-retained-hire measure silently returns the company-wide
 -- attrition rate for every channel -- a wrong answer that looks plausible.
 -- ===========================================================================
+-- Each dimension carries a sort_order column alongside the value. Two
+-- reasons, both practical: Power BI cannot infer a header row in a
+-- single-column CSV (it names the column "Column1" and turns the real header
+-- into a data row), and seniority needs to sort Junior-Mid-Senior-Lead rather
+-- than alphabetically.
 CREATE OR REPLACE VIEW dim_source_channel AS
-SELECT DISTINCT source_channel
-FROM fct_application
-UNION
-SELECT DISTINCT hire_source_channel
-FROM dim_employee
-WHERE hire_source_channel IS NOT NULL;
+SELECT source_channel, ROW_NUMBER() OVER (ORDER BY source_channel) AS sort_order
+FROM (
+    SELECT DISTINCT source_channel FROM fct_application
+    UNION
+    SELECT DISTINCT hire_source_channel FROM dim_employee
+    WHERE hire_source_channel IS NOT NULL
+) s;
 
 
 -- ===========================================================================
--- dim_org  |  shared dimension for department / job family / location
+-- Org dimensions  |  one table per attribute
+--
+-- Replaces an earlier single dim_org holding department + job_family +
+-- location together. That could not work: a relationship's "one" side must be
+-- unique, and in a combination table every attribute repeats. One table per
+-- attribute is the standard answer, and each relates to BOTH fact views so a
+-- slicer filters cost and attrition together.
+--
+-- department is omitted deliberately: in this dataset it is identical to
+-- job_family, and a second copy of the same attribute invites the mistake of
+-- slicing by one while grouping by the other.
 -- ===========================================================================
-CREATE OR REPLACE VIEW dim_org AS
-SELECT DISTINCT department, job_family, location
-FROM fct_employment_event
-UNION
-SELECT DISTINCT department, job_family, location
-FROM dim_requisition;
+CREATE OR REPLACE VIEW dim_job_family AS
+SELECT job_family, ROW_NUMBER() OVER (ORDER BY job_family) AS sort_order
+FROM (
+    SELECT DISTINCT job_family FROM fct_employment_event WHERE job_family IS NOT NULL
+    UNION
+    SELECT DISTINCT job_family FROM dim_requisition
+) j;
+
+
+CREATE OR REPLACE VIEW dim_seniority AS
+SELECT seniority,
+       CASE seniority
+           WHEN 'Junior' THEN 1
+           WHEN 'Mid'    THEN 2
+           WHEN 'Senior' THEN 3
+           WHEN 'Lead'   THEN 4
+           ELSE 9
+       END AS sort_order
+FROM (
+    SELECT DISTINCT seniority FROM fct_employment_event WHERE seniority IS NOT NULL
+    UNION
+    SELECT DISTINCT seniority FROM dim_requisition
+) s;
+
+
+CREATE OR REPLACE VIEW dim_location AS
+SELECT location, ROW_NUMBER() OVER (ORDER BY location) AS sort_order
+FROM (
+    SELECT DISTINCT location FROM fct_employment_event WHERE location IS NOT NULL
+    UNION
+    SELECT DISTINCT location FROM dim_requisition
+) l;
 
 
 -- ===========================================================================
@@ -188,7 +230,36 @@ GROUP BY d.year_month, e.department;
 -- carry the censoring rule into the model so a DAX measure cannot
 -- accidentally ignore it.
 -- ===========================================================================
+-- Org attributes come from the employee's LATEST non-termination record, not
+-- from the termination event.
+--
+-- This matters more than it looks. Taking them from the termination event
+-- leaves every active employee NULL -- 57% of this population -- so any
+-- attrition figure sliced by department or job family would be computed over
+-- leavers alone. It returns a number, the number looks plausible, and it is
+-- wrong. Termination TYPE and REASON still come from the termination event,
+-- because that is the only place they exist.
 CREATE OR REPLACE VIEW vw_employee_tenure AS
+WITH latest_assignment AS (
+    SELECT
+        employee_id,
+        department,
+        job_family,
+        seniority,
+        location,
+        manager_id,
+        ROW_NUMBER() OVER (
+            PARTITION BY employee_id
+            ORDER BY CAST(effective_date AS DATE) DESC, employment_event_id DESC
+        )                                                                 AS rn
+    FROM fct_employment_event
+    WHERE event_type <> 'Termination'
+),
+termination AS (
+    SELECT employee_id, termination_type, termination_reason
+    FROM fct_employment_event
+    WHERE event_type = 'Termination'
+)
 SELECT
     e.employee_id,
     e.application_id,
@@ -206,13 +277,16 @@ SELECT
               AND CAST(e.termination_date AS DATE)
                   - CAST(e.original_hire_date AS DATE) < 365
          THEN 1 ELSE 0 END                                                AS left_within_12m,
-    ev.termination_type,
-    ev.termination_reason,
-    ev.department,
-    ev.job_family,
-    ev.seniority,
-    ev.location
+    t.termination_type,
+    t.termination_reason,
+    la.department,
+    la.job_family,
+    la.seniority,
+    la.location,
+    la.manager_id
 FROM dim_employee e
-LEFT JOIN fct_employment_event ev
-       ON ev.employee_id = e.employee_id
-      AND ev.event_type  = 'Termination';
+LEFT JOIN latest_assignment la
+       ON la.employee_id = e.employee_id
+      AND la.rn = 1
+LEFT JOIN termination t
+       ON t.employee_id = e.employee_id;
