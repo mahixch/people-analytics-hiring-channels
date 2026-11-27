@@ -30,7 +30,9 @@ OUT = os.path.join(ROOT, "powerbi", "model_csv")
 # date dimension copied straight across.
 VIEWS = [
     "dim_source_channel",
-    "dim_org",
+    "dim_job_family",
+    "dim_seniority",
+    "dim_location",
     "vw_hires",
     "vw_stage_dwell",
     "vw_headcount_monthly",
